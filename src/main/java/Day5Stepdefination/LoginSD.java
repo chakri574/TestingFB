@@ -1,6 +1,11 @@
 package Day5Stepdefination;
 
+import java.io.IOException;
+
+import com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter;
+
 import Day4Locatorpage.loginLC;
+import Day6Genericmethods.ScreenshortC;
 import io.cucumber.java.en.And;
 import io.cucumber.java.en.Given;
 import io.cucumber.java.en.Then;
@@ -26,6 +31,21 @@ public class LoginSD extends loginLC
 		enter_password(password);
 	}
 	
+	@When("^user enter valid usernamem \"([^\"]*)\"$")
+	public static void  userentersvalidusernameM(String username) throws IOException
+	{
+		enter_email(username);
+		ExtentCucumberAdapter.addTestStepLog("entered the username   "+username);
+		ExtentCucumberAdapter.addTestStepScreenCaptureFromPath(ScreenshortC.capturescrrenshort(), "entered email");
+	}
+	
+	@And("^user enter valid passwordm \"([^\"]*)\"$")
+	public static void  userentersvalidpasswordM (String password) throws IOException
+	{
+		enter_password(password);
+		ExtentCucumberAdapter.addTestStepLog("entered the username   "+password);
+		ExtentCucumberAdapter.addTestStepScreenCaptureFromPath(ScreenshortC.capturescrrenshort(), "entered password");
+	}
 	@And("user click on login")
 	public static void user_click_on_login() throws InterruptedException
 	{

@@ -32,3 +32,15 @@ Scenario:validate the facebook login feature with empty username and empty passw
 Given user should on login page
 And user click on login
 Then user can see error message email
+
+@SIT
+Scenario Outline: Validate the login functionality with valid username and password
+Given user should on login page
+When user enter valid usernamem "<username>"
+And user enter valid passwordm "<password>"
+And user click on login
+ 
+ Examples: 
+|username|password|
+|kphp@gmailcom|P3234#$$$|
+|selenium@gmaillcom|P334sdTet|

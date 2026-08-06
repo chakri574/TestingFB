@@ -11,7 +11,7 @@ import Day4Baseclass.loginBC;
 
 public class ScreenshortC extends loginBC
 {
-  public static String capture_scrrenshort() throws IOException
+  public static String capturescrrenshort() throws IOException
   {
 	  TakesScreenshot ts = (TakesScreenshot)driver;
 	  File src= ts.getScreenshotAs(OutputType.FILE);
