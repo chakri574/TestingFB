@@ -12,7 +12,10 @@ import io.cucumber.testng.CucumberOptions;
 				 
         		 "com.aventstack.extentreports.cucumber.adapter.ExtentCucumberAdapter:",
         		
-        		 },
+        		 "rerun:target/storedfailedtestcasedata.txt"
+		 
+		 },
+		 
 	tags="@SIT",
  monochrome = true //true if terminal output should be without colours.
 )

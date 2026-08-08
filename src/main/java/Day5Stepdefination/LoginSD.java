@@ -14,7 +14,7 @@ import io.cucumber.java.en.When;
 public class LoginSD extends loginLC
 {
 	@Given("user should on login page")
-   public static void user_on_login_page()
+   public static void user_should_on_loginpage()
    {
 		browser_lanch();
    }
@@ -31,7 +31,7 @@ public class LoginSD extends loginLC
 		enter_password(password);
 	}
 	
-	@When("^user enter valid usernamem \"([^\"]*)\"$")
+	@When("^user enter valid usernamemethod \"([^\"]*)\"$")
 	public static void  userentersvalidusernameM(String username) throws IOException
 	{
 		enter_email(username);
@@ -39,7 +39,7 @@ public class LoginSD extends loginLC
 		ExtentCucumberAdapter.addTestStepScreenCaptureFromPath(ScreenshortC.capturescrrenshort(), "entered email");
 	}
 	
-	@And("^user enter valid passwordm \"([^\"]*)\"$")
+	@And("^user enter valid passwordmethod \"([^\"]*)\"$")
 	public static void  userentersvalidpasswordM (String password) throws IOException
 	{
 		enter_password(password);
